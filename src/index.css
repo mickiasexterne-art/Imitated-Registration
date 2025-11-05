@@ -1,0 +1,116 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 10%;
+
+    --primary: 270 60% 25%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 270 20% 95%;
+    --secondary-foreground: 270 60% 25%;
+
+    --muted: 270 15% 96%;
+    --muted-foreground: 0 0% 40%;
+
+    --accent: 270 70% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 270 15% 90%;
+    --input: 270 15% 95%;
+    --ring: 270 70% 50%;
+
+    --radius: 0.75rem;
+    
+    /* Custom tokens for black purple design */
+    --student-card: 270 60% 25%;
+    --student-card-foreground: 0 0% 100%;
+    --score-highlight: 270 70% 50%;
+    --score-highlight-foreground: 0 0% 100%;
+    --nav-background: 0 0% 100%;
+    --footer-background: 270 60% 25%;
+    --gradient-start: 270 20% 98%;
+    --gradient-end: 270 15% 96%;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 0 0% 5%;
+    --foreground: 270 20% 95%;
+
+    --card: 270 30% 10%;
+    --card-foreground: 270 20% 95%;
+
+    --popover: 270 30% 10%;
+    --popover-foreground: 270 20% 95%;
+
+    --primary: 270 85% 70%;
+    --primary-foreground: 0 0% 0%;
+
+    --secondary: 270 25% 15%;
+    --secondary-foreground: 270 20% 95%;
+
+    --muted: 270 20% 18%;
+    --muted-foreground: 270 15% 70%;
+
+    --accent: 280 90% 70%;
+    --accent-foreground: 0 0% 0%;
+
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 270 25% 20%;
+    --input: 270 25% 18%;
+    --ring: 270 85% 70%;
+    
+    --student-card: 270 25% 12%;
+    --student-card-foreground: 270 20% 95%;
+    --score-highlight: 280 90% 70%;
+    --score-highlight-foreground: 0 0% 0%;
+    --nav-background: 270 30% 8%;
+    --footer-background: 0 0% 3%;
+    --gradient-start: 0 0% 5%;
+    --gradient-end: 270 30% 8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}

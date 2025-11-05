@@ -1,0 +1,5 @@
+admission_no,first_name,full_name,school,stream,sex,total_score,Chemistry,Biology,Mathematics,Physics,English,Scholastic Aptitude Test
+N-001,Mickias,Mickias Abebe,Sunrise High,Natural Sc.,M,327.5,85.5,79,92,88,83,100
+N-002,Sara,Sara Teshome,Sunrise High,Natural Sc.,F,315,80,82,90,76,77,100
+N-003,Abel,Abel K.,Hills Academy,Natural Sc.,M,289,70,74,81,72,65,90
+
